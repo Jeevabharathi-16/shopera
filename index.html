@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap css CDN link-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <!--css link-->
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg bg-warning" id="home">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Shopera</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./products.html">Products</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#ele">Electronics</a></li>
+                            <li><a class="dropdown-item" href="#men">Men's Clothing</a></li>
+                            <li><a class="dropdown-item" href="#women">Women's Clothing</a></li>
+                            <li><a class="dropdown-item" href="#jewel">Jewellery</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./cart.html">Cart</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search Products" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+
+                <!-- signup modal -->
+                <!-- Button trigger modal -->
+                <button type="button" class="btn btn-secondary ms-3" data-bs-toggle="modal" data-bs-target="#signup">
+                    SignUp
+                </button>
+
+                <!-- Modal -->
+                <div class="modal fade" id="signup" tabindex="-1" aria-labelledby="exampleModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h1 class="modal-title fs-5" id="exampleModalLabel">SIGNUP</h1>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <form action="">
+                                    <input class="form-control mb-3" type="text" placeholder="Enter Fullname"
+                                        name="fullname" required>
+                                    <input class="form-control mb-3" type="email" placeholder="Enter Email"
+                                        name="email" required>
+                                    <input class="form-control mb-3" type="tel" placeholder="Mobile number"
+                                        name="mobile" required>
+                                    <input class="form-control mb-3" type="password" placeholder="Set Password"
+                                        name="password" required>    
+                                    <button type="submit" class="btn btn-success">Signup</button>
+
+                                </form>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- login modal -->
+                <!-- Button trigger modal -->
+                <button type="button" class="btn btn-secondary ms-3" data-bs-toggle="modal" data-bs-target="#login">
+                    Login
+                </button>
+
+                <!-- Modal -->
+                <div class="modal fade" id="login" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h1 class="modal-title fs-5" id="exampleModalLabel">LOGIN</h1>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <form action="">
+                                    <input class="form-control mb-3" type="email" placeholder="Enter Email"
+                                        name="email" required>
+                                    <input class="form-control mb-3" type="password" placeholder="Enter a password"
+                                        name="password" required>
+                                    <button type="submit" class="btn btn-success">Login</button>
+
+                                </form>
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#signup">New user?</a>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <!-- image carousel -->
+                <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active" data-bs-interval="1000">
+                            <img src="./Asserts/images/1.webp" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="1000">
+                            <img src="./Asserts/images/2.jpg" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="1000">
+                            <img src="./Asserts/images/3.jpg" class="d-block w-100" alt="...">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+
+            </div>
+
+            <div id="ele" class="col-12 bg-electronics" style="height: 100vh;">
+                <h1 class="text-white">Electronics</h1>
+                <p class="text-white text-start w-75 m-auto">Discover the latest and most innovative electronics
+                    designed to make your life smarter, faster, and
+                    more connected. Whether you’re upgrading your home, boosting productivity, or staying entertained,
+                    our wide range of high-quality gadgets offers something for everyone. From powerful smartphones and
+                    sleek laptops to immersive smart TVs and crisp audio devices, each product is built with advanced
+                    technology and user-friendly features for maximum convenience. Enjoy seamless connectivity,
+                    long-lasting durability, and modern designs that perfectly fit your lifestyle. Shop now and
+                    experience the ideal blend of innovation, performance, and reliability — upgrade your world with
+                    electronics that work as hard as you do.</p>
+                <a href="./electronics.html" class="elec">
+                    <button class="btn btn-info text-white">View Electronic Products</button>
+                </a>
+
+                <a href="#home"><i class="fa-solid fa-up-long"></i></a>
+            </div>
+            <div id='men' class="col-12 bg-mens_clothing" style="height: 100vh;">
+                <h1 class="text-white">Men's Clothing</h1>
+                <p class="text-white text-start w-75 m-auto">Discover a stylish range of men’s clothing designed for
+                    comfort, confidence, and everyday wear. From trendy t-shirts and premium shirts to durable denim and
+                    tailored trousers, each piece offers great fit, quality fabric, and modern style. Whether for work,
+                    casual outings, or special events, our collection blends fashion and functionality effortlessly.
+                    Upgrade your wardrobe with outfits that keep you looking your best every day.</p>
+                <a href="./men's_cloth.html">
+                    <button class="btn btn-info text-white">View Men's clothes</button>
+                </a>
+                <a href="#home"><i class="fa-solid fa-up-long"></i></a>
+            </div>
+
+            <div id='women' class="col-12 bg-women_clothing" style="height: 100vh;">
+                <h1 class="text-white">women's Clothing</h1>
+                <p class="text-white text-start w-75 m-auto">Discover a chic and versatile range of women’s clothing
+                    designed to bring style, comfort, and confidence to every moment. From elegant dresses and trendy
+                    tops to cozy casual wear and perfectly fitted bottoms, each piece is crafted with quality fabrics
+                    and modern designs. Whether you're dressing for work, outings, or special occasions, our collection
+                    blends fashion and functionality beautifully. Upgrade your wardrobe with outfits that help you look
+                    and feel your best every day.</p>
+                <a href="./women'scloth.html">
+                    <button class="btn btn-info text-white">View Women's clothes</button>
+                </a>
+                <a href="#home"><i class="fa-solid fa-up-long"></i></a>
+            </div>
+
+            <div id='jewel' class="col-12 bg-jewel" style="height: 100vh;">
+                <h1 class="text-white">Jewelleries</h1>
+                <p class="text-white text-start w-75 m-auto">Discover a stunning collection of jewellery designed to add
+                    elegance, sparkle, and personality to every occasion. From delicate necklaces and stylish earrings
+                    to timeless rings and beautiful bracelets, each piece is crafted with attention to detail and
+                    premium quality. Whether you prefer classic designs or modern trends, our jewellery enhances your
+                    look effortlessly. Perfect for daily wear or special moments, these pieces let you shine with
+                    confidence and style.</p>
+                <a href="./jewels.html">
+                    <button class="btn btn-info text-white">View Women's clothes</button>
+                </a>
+                <a class="section-up-icon" href="#home"><i class="fa-solid fa-up-long"></i></a>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="./app.js"></script>
+    <!-- Bootstarp JS CDN link-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

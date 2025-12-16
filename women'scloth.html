@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <!-- Bootstrap css CDN link-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 class="text-center bg-warning">Women's Cloth collection</h1>
+    <div class="row print">
+
+    </div>
+
+
+    <script>
+        const productsMain = document.querySelector(".print");
+
+        productsMain.innerHTML = "<h2>Loading...</h2>";
+
+        (async () => {
+
+            let data = await (await fetch("https://fakestoreapi.com/products")).json();
+
+            // Get only electronics
+            let electronics = data.filter(item => item.category === "women's clothing");
+
+            let output = "";
+
+            for (const product of electronics) {
+                const { image, title, price } = product;
+
+                output += `<div class="col-3">
+                    <div class="card"> 
+                        <img src="${image}" class="card-img-top" alt="${title}">
+                        <div class="card-body">
+                            <p class="card-title">${title}</p>
+                            <p class="card-title">$${price}</p>
+                            <a href="#" class="btn btn-primary">Cart</a>
+                        </div>
+                    </div>
+                </div>`
+            }
+
+            productsMain.innerHTML = output;
+
+        })();
+
+
+    </script>
+    <!-- Bootstarp JS CDN link-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

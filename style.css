@@ -1,0 +1,68 @@
+body{
+    background-color: gainsboro;
+}
+.navbar-brand{
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: .5rem;
+    
+}
+.navbar-brand:hover{
+    color: wheat;
+}
+
+.carousel{
+    height: 90vh;
+    width: 100%;
+}
+
+.carousel img{
+    height: 90vh;
+    width: 100%;
+}
+
+.bg-electronics{
+    background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url(./Asserts/images/bg-ele.jpg) no-repeat center/cover;
+    align-content: center;
+    text-align: center;
+    margin-top: 2rem;
+    h1{
+        font-size: 6rem;
+        text-transform: uppercase;
+    }
+}
+
+.bg-mens_clothing{
+    background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),url(./Asserts/images/bg-men1.webp) no-repeat center/cover;
+    align-content: center;
+    text-align: center;
+    h1{
+        font-size: 6rem;
+        text-transform: uppercase;
+    }
+}
+
+.bg-women_clothing{
+    background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),url(./Asserts/images/bg-women.jpg) no-repeat center/cover;
+    align-content: center;
+    text-align: center;
+    h1{
+        font-size: 6rem;
+        text-transform: uppercase;
+    }
+}
+.bg-jewel{
+    background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),url(./Asserts/images/bg-jewel.cms) no-repeat center/cover;
+    align-content: center;
+    text-align: center;
+    h1{
+        font-size: 6rem;
+        text-transform: uppercase;
+    }
+}
+.card{
+    height : 60vh;
+}
+.card img{
+    height : 50%
+}
